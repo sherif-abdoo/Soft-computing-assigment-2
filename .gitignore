@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+ga_java/out/
+best_hybrid_model.npz
