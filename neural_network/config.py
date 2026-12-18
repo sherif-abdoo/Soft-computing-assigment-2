@@ -10,5 +10,6 @@ DEFAULT_CONFIG = {
     "learning_rate": 0.1,
     "epochs": 1000,
     "batch_size": 4,
+    "loss": "mse",
     "seed": 42,
 }

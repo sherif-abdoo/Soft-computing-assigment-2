@@ -34,6 +34,40 @@ network.predict_classes(inputs)                 # 0/1, or argmax for many output
 network.evaluate(inputs, targets, "accuracy")   # or "mse"
 ```
 
+## Member 2: loss functions and training
+
+Member 2 is responsible for loss functions, mini-batch training, backpropagation,
+model saving/loading, and the XOR verification example.
+
+```python
+from neural_network import Network
+
+inputs = [[0, 0], [0, 1], [1, 0], [1, 1]]
+targets = [[0], [1], [1], [0]]
+
+config = {
+    "input_size": 2,
+    "layers": [
+        {"neurons": 4, "activation": "tanh"},
+        {"neurons": 1, "activation": "sigmoid"},
+    ],
+    "learning_rate": 0.5,
+    "epochs": 5000,
+    "batch_size": 4,
+    "loss": "binary_crossentropy",
+    "seed": 42,
+}
+
+network = Network(config)
+history = network.train(inputs, targets, verbose=True)
+print(network.predict(inputs))
+print(network.evaluate(inputs, targets, "accuracy"))
+network.save_model("xor_model.npz")
+
+loaded = Network.load_model("xor_model.npz")
+print(loaded.predict(inputs))
+```
+
 ### Notes for Member 2 (training)
 - Each `Layer` saves `last_inputs`, `last_z` and `last_output` during `forward()`.
 - Each activation has `derivative(z)` for backpropagation.
