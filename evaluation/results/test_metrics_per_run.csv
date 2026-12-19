@@ -1,0 +1,9 @@
+system,run,config,accuracy,precision,recall,f1
+Plain NN,seed 1,"16 relu, lr=0.100",0.932,0.9425,0.8765,0.9083
+Plain NN,seed 2,"16 relu, lr=0.100",0.9272,0.9624,0.8436,0.8991
+Plain NN,seed 3,"16 relu, lr=0.100",0.9335,0.9548,0.8683,0.9095
+Plain NN,seed 4,"16 relu, lr=0.100",0.932,0.9132,0.9095,0.9113
+Plain NN,seed 5,"16 relu, lr=0.100",0.9304,0.9502,0.8642,0.9052
+Hybrid NN+GA,run 1,"26 relu, lr=0.064",0.9304,0.9543,0.8601,0.9048
+Hybrid NN+GA,run 2,"22-11 relu, lr=0.285",0.9256,0.8984,0.9095,0.9039
+Hybrid NN+GA,run 3,"27-18 relu, lr=0.010",0.9241,0.9493,0.8477,0.8957

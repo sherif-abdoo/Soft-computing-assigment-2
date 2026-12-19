@@ -1,0 +1,4 @@
+Best config found by GA: {'input_size': 57, 'layers': [{'neurons': 25, 'activation': 'relu'}, {'neurons': 20, 'activation': 'relu'}, {'neurons': 1, 'activation': 'sigmoid'}], 'learning_rate': 0.07898462604595442, 'loss': 'binary_crossentropy', 'epochs': 1000, 'batch_size': 32, 'seed': 42}
+GA best validation accuracy: 0.935
+Test accuracy: 0.9256
+GA progress (best per generation): [0.929, 0.933, 0.933, 0.933, 0.933, 0.933, 0.933, 0.933, 0.933]
